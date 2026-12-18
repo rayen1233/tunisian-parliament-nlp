@@ -10,7 +10,7 @@ The paper analyses the 722 verbatim plenary records published by the Assembly of
 
 All records come from the ARP's public archive of deliberations, [archive.arp.tn](https://archive.arp.tn/opac_css/index.php?lvl=categ_see&id=5&main=1). Each record is a PDF shared through `drive.arp.tn`. `data/sessions.csv` lists every record used, with its date, legislature, link and text source (PDF text layer or OCR). Four records could not be downloaded (server error) and are marked `in_corpus = False`.
 
-The raw PDFs and the full turn-level corpus are not in this repository because of their size. They can be rebuilt with the scripts below; the turn-level corpus will be published separately.
+The raw PDFs and the full turn-level corpus are not in this repository because of their size. They can be rebuilt with the scripts below. The turn-level corpus is on Hugging Face: https://huggingface.co/datasets/akkariexd/tunisian-parliament-debates
 
 ## Pipeline
 
