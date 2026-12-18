@@ -21,6 +21,6 @@ by_year = df.groupby("year")[cols].sum()
 by_year = by_year.div(by_year.sum(1), axis=0) * 100
 by_leg = df.groupby("legislature")[cols].sum()
 by_leg = by_leg.div(by_leg.sum(1), axis=0) * 100
-by_year.round(2).to_csv(f"{RAW}/share_by_year_{K}.csv")
-by_leg.round(2).T.sort_values(by_leg.index[0], ascending=False).to_csv(f"{RAW}/share_by_leg_{K}.csv")
+by_year.round(4).to_csv(f"{RAW}/share_by_year_{K}.csv")
+by_leg.round(4).T.sort_values(by_leg.index[0], ascending=False).to_csv(f"{RAW}/share_by_leg_{K}.csv")
 print(by_leg.round(1).T.sort_values("ARP 2014-2019", ascending=False).to_string())
