@@ -1,5 +1,7 @@
 # Tunisian parliamentary debates, 2014–2026
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25399909.svg)](https://doi.org/10.5281/zenodo.25399909)
+
 Code (without comments) and derived data for the paper *From Institutions to Infrastructure: A Computational Analysis of Tunisian Parliamentary Debates, 2014–2026*.
 
 The paper analyses the 722 verbatim plenary records published by the Assembly of the Representatives of the People (ARP) from December 2014 to November 2026: 48,212 pages, 151,057 speaker turns and 29.8 million words. It measures what the plenary talks about (a 40-topic NMF model), how sittings are conducted, which bills reach the floor, how much deputies speak about their regions, and the place of the National Council of Regions and Districts in joint budget sittings.
@@ -63,6 +65,10 @@ Python 3.11 or later, and Tesseract 5 with Arabic data for the OCR step.
 ```
 pip install -r requirements.txt
 ```
+
+## Citation
+
+Version v1.0 of this repository is archived on Zenodo: https://doi.org/10.5281/zenodo.25399909
 
 ## Licence
 
