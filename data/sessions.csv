@@ -45,12 +45,12 @@ notice,date,legislature,title,source_url,text_source,in_corpus
 413,2015-08-03,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 01 من الدورة الإستثنائية بتاريخ 03/08/2015,https://drive.arp.tn/index.php/s/SdsBi2osNZ6K8MF,text layer,True
 2884,2015-08-05,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 03 من الدورة الإستثنائية بتاريخ 05/08/2015,https://drive.arp.tn/index.php/s/rLdzci4WxRDG8oF,text layer,True
 415,2015-08-06,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 04 من الدورة الإستثنائية بتاريخ 06/08/2015,https://drive.arp.tn/index.php/s/YpBQrEdqtiztAq9,text layer,True
-416,2025-08-27,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 05 من الدورة الإستثنائية بتاريخ 27/08/2025,https://drive.arp.tn/index.php/s/7QAxnSXkLNLwRDb,text layer,True
+416,2015-08-27,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 05 من الدورة الإستثنائية بتاريخ 27/08/2025,https://drive.arp.tn/index.php/s/7QAxnSXkLNLwRDb,text layer,True
 420,2015-08-28,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 06 من الدورة الإستثنائية بتاريخ 28/08/2015,https://drive.arp.tn/index.php/s/M2xKfnDn2MkLdC2,text layer,True
 417,2015-09-01,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 07 من الدورة الإستثنائية بتاريخ 01/09/2015,https://drive.arp.tn/index.php/s/RL8GXtNpanntgSY,text layer,True
 418,2015-09-08,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 08 من الدورة الإستثنائية بتاريخ 08/09/2015,https://drive.arp.tn/index.php/s/NRpErzYq5yLqnn4,text layer,True
 419,2015-09-09,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 09 من الدورة الإستثنائية بتاريخ 09/09/2015,https://drive.arp.tn/index.php/s/Kib5S42Zc52ksgN,text layer,True
-2886,2015-??-??,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 10 من الدورة الإستثنائية بتاريخ 01 أكتوبر 2015.,https://drive.arp.tn/index.php/s/PzMt4ZgpCcp3dGz,text layer,True
+2886,2015-10-01,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 10 من الدورة الإستثنائية بتاريخ 01 أكتوبر 2015.,https://drive.arp.tn/index.php/s/PzMt4ZgpCcp3dGz,text layer,True
 155,2016-09-16,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 1 من الدورة الاستثنائية الثانية 2016 بتاريخ 16/09/2016,https://drive.arp.tn/index.php/s/REwc4GeBFHTEkB8,text layer,True
 154,2016-08-26,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 1من الدورة الاستثنائية الأولى 2016 بتاريخ 26/08/2016,https://drive.arp.tn/index.php/s/yJMRLdEDDZQCDo6,ocr,True
 156,2016-09-17,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 2 من الدورة الاستثنائية الثانية 2016 بتاريخ 2016/09/17,https://drive.arp.tn/index.php/s/49MA74fHNY3timn,text layer,True
@@ -139,7 +139,7 @@ notice,date,legislature,title,source_url,text_source,in_corpus
 228,2017-09-12,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 2 من الدورة الاستثنائية 12/09/2017,https://drive.arp.tn/index.php/s/2knfrJHoAJ3ygkE,text layer,True
 224,2017-09-13,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 3 من الدورة الاستثنائية 13/09/2017,https://drive.arp.tn/index.php/s/LQYqPJXdPDJgWKg,ocr,True
 225,2017-09-20,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 4 من الدورة الاستثنائية 20/09/2017,https://drive.arp.tn/index.php/s/EWkJmYrMkNMidNF,text layer,True
-226,2017-??-??,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 5 من الدورة الاستثنائية سبتمبر 2017.,https://drive.arp.tn/index.php/s/mQynCRjPst6BG6G,ocr,True
+226,2017-09-15,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 5 من الدورة الاستثنائية سبتمبر 2017.,https://drive.arp.tn/index.php/s/mQynCRjPst6BG6G,ocr,True
 227,2017-09-26,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 6 من الدورة الاستثنائية 26/09/2017,https://drive.arp.tn/index.php/s/9qiPXzjzQN4AH5F,ocr,True
 7611,2016-10-17,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 01 بتاريخ 2016/10/17,http://drive.arp.tn/index.php/s/G6YxSBfKj3rTRM9,ocr,True
 7612,2016-11-01,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 02 بتاريخ 2016/11/01,http://drive.arp.tn/index.php/s/Ekg4rXqf5Do7Xsw,text layer,True
@@ -280,7 +280,7 @@ notice,date,legislature,title,source_url,text_source,in_corpus
 248,2018-04-19,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 61 بتاريخ 19/04/2018,https://drive.arp.tn/index.php/s/FF5zs6XeiNkk3kH,text layer,True
 247,2018-04-19,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 62 بتاريخ 19-04-2018,https://drive.arp.tn/index.php/s/CftbxZSRsgJzfd9,ocr,True
 246,2018-04-26,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 63 بتاريخ 26/04/2018,https://drive.arp.tn/index.php/s/MnKDJSqkqiQnRNA,text layer,True
-245,2018-??-??,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 64 بتاريخ 2018-/05/08,https://drive.arp.tn/index.php/s/kTaj5ZqCwEJkdRZ,text layer,True
+245,2018-05-08,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 64 بتاريخ 2018-/05/08,https://drive.arp.tn/index.php/s/kTaj5ZqCwEJkdRZ,text layer,True
 244,2018-05-15,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 65 بتاريخ 2018/05/15,https://drive.arp.tn/index.php/s/g9SZnRQ3sEJfiMb,text layer,True
 243,2018-05-16,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 66 بتاريخ 2018/05/16,https://drive.arp.tn/index.php/s/yz5sjB8pRMTPePz,ocr,True
 242,2018-05-21,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 67 بتاريخ 2018/05/21,https://drive.arp.tn/index.php/s/XcC49oRxKYXq5WX,ocr,True
@@ -433,8 +433,8 @@ notice,date,legislature,title,source_url,text_source,in_corpus
 412,2019-07-31,ARP 2014-2019,مداولات مجلس نواب الشعب الجلسة عدد 118 بتاريخ 2019/07/31,https://drive.arp.tn/index.php/s/HtoJKjkYifztNeC,text layer,True
 7855,2019-08-22,ARP 2014-2019,مداولات مجلس نواب الشعب دورة استثنائية الجلسة عدد 01 تاريخ 22/08/2019,https://drive.arp.tn/index.php/s/y7EzQagpSR4CsQd,text layer,True
 7857,2019-10-23,ARP 2014-2019,مداولات مجلس نواب الشعب دورة استثنائية الجلسة عدد 02 بتاريخ 23/10/2019,https://drive.arp.tn/index.php/s/2akJaixRCDG9qZs,ocr,True
-3607,2019-??-??,ARP 2014-2019,جلسة 22 اوت 2019,https://drive.arp.tn/index.php/s/y7EzQagpSR4CsQd,text layer,True
-3608,2019-??-??,ARP 2014-2019,جلسة 23 اكتوبر 2019,https://drive.arp.tn/index.php/s/2akJaixRCDG9qZs,ocr,True
+3607,2019-08-22,ARP 2014-2019,جلسة 22 اوت 2019,https://drive.arp.tn/index.php/s/y7EzQagpSR4CsQd,text layer,True
+3608,2019-10-23,ARP 2014-2019,جلسة 23 اكتوبر 2019,https://drive.arp.tn/index.php/s/2akJaixRCDG9qZs,ocr,True
 1896,2020-09-01,ARP 2019-2024,جلسة التصويت على منح الثقة للحكومة بتاريخ 01/09/2020,https://drive.arp.tn/index.php/s/djb2YsLE6p8NrsK,text layer,True
 1897,2019-11-14,ARP 2019-2024,مداولات مجلس نواب الشعب الجلسة عدد 01 بتاريخ 13-2019/11/14,https://drive.arp.tn/index.php/s/pmyzoDanYdTHori,text layer,True
 1898,2019-11-18,ARP 2019-2024,مداولات مجلس نواب الشعب الجلسة عدد 02 بتاريخ 18/11/2019,https://drive.arp.tn/index.php/s/x7bt74EtLDyWSRb,ocr,True
@@ -538,7 +538,7 @@ notice,date,legislature,title,source_url,text_source,in_corpus
 1881,2023-04-26,ANP 2023-2027,مداولات مجلس نواب الشعب الجلسة عدد 07 بتاريخ 26/04/2023,https://drive.arp.tn/index.php/s/YNmJbMNmpapJNRW,text layer,True
 1882,2023-04-27,ANP 2023-2027,مداولات مجلس نواب الشعب الجلسة عدد 08 بتاريخ 27/04/2023,https://drive.arp.tn/index.php/s/H5NAAHHY3kAfQFw,text layer,True
 1883,2023-04-28,ANP 2023-2027,مداولات مجلس نواب الشعب الجلسة عدد 09 بتاريخ 28/04/2023,https://drive.arp.tn/index.php/s/o7N6AyR9dsbkY2H,text layer,True
-1884,2023-17-16,ANP 2023-2027,مداولات مجلس نواب الشعب الجلسة عدد 10بتاريخ 11و16-17-2023/05/18,https://drive.arp.tn/index.php/s/X6deS8tkzGLkfKC,text layer,True
+1884,2023-05-11,ANP 2023-2027,مداولات مجلس نواب الشعب الجلسة عدد 10بتاريخ 11و16-17-2023/05/18,https://drive.arp.tn/index.php/s/X6deS8tkzGLkfKC,text layer,True
 7763,2023-05-23,ANP 2023-2027,مداولات مجلس نواب الشعب الجلسة عدد 11 بتاريخ 2023/05/23,https://drive.arp.tn/index.php/s/GDidBXniek9fng4,text layer,True
 1886,2023-06-01,ANP 2023-2027,مداولات مجلس نواب الشعب الجلسة عدد 12 بتاريخ 01/06/2023,https://drive.arp.tn/index.php/s/9R2bdRnBtpFiDHY,text layer,True
 1887,2023-07-05,ANP 2023-2027,مداولات مجلس نواب الشعب الجلسة عدد 13 بتاريخ 05/07/2023,https://drive.arp.tn/index.php/s/jXQb45Peyc5i9ke,text layer,True
@@ -599,7 +599,7 @@ notice,date,legislature,title,source_url,text_source,in_corpus
 1874,2024-07-17,ANP 2023-2027,مداولات مجلس نواب الشعب الجلسة عدد 47 بتاريخ 16-2024/07/17,https://drive.arp.tn/index.php/s/Sxsn8BejrpZgtdJ,ocr,True
 7662,2024-07-23,ANP 2023-2027,مداولات مجلس نواب الشعب الجلسة عدد 48 بتاريخ 23/07/2024,https://drive.arp.tn/index.php/s/jTxqq5QPGEsnr9Z,text layer,True
 7663,2024-07-31,ANP 2023-2027,مداولات مجلس نواب الشعب الجلسة عدد 49 بتاريخ 30-2024/07/31,https://drive.arp.tn/index.php/s/P2orcPxpnLrYnWD,text layer,True
-7748,2024-??-??,ANP 2023-2027,مداولات مجلس نواب الشعب جلسة استثنائية بتاريخ 27 سبتمبر 2024,https://drive.arp.tn/index.php/s/ArSAo3i5dkQKbdb,ocr,True
+7748,2024-09-27,ANP 2023-2027,مداولات مجلس نواب الشعب جلسة استثنائية بتاريخ 27 سبتمبر 2024,https://drive.arp.tn/index.php/s/ArSAo3i5dkQKbdb,ocr,True
 7667,2024-10-29,ANP 2023-2027,مداولات مجلس نواب الشعب الجلسة عدد 01 بتاريخ 29/10/2024,https://drive.arp.tn/index.php/s/yEirAfHbo7FaAwK,text layer,True
 7668,2024-11-08,ANP 2023-2027,مداولات مجلس نواب الشعب الجلسة عدد 02 بتاريخ 08/11/2024,https://drive.arp.tn/index.php/s/rQMae5oP3NWHSyK,text layer,True
 7669,2024-11-09,ANP 2023-2027,مداولات مجلس نواب الشعب الجلسة عدد 03 بتاريخ 09/11/2024,https://drive.arp.tn/index.php/s/x5dFSZNomibSdK7,text layer,True
@@ -660,10 +660,10 @@ notice,date,legislature,title,source_url,text_source,in_corpus
 7859,2025-07-01,ANP 2023-2027,مداولات مجلس نواب الشعب الجلسة عدد 57 بتاريخ 01/07/2025,https://drive.arp.tn/index.php/s/HKQNzdCd3cbnLBA,text layer,True
 7861,2025-07-07,ANP 2023-2027,مداولات مجلس نواب الشعب الجلسة عدد 58 بتاريخ 07/07/2025,https://drive.arp.tn/index.php/s/zXfwaYGzkA3xnS3,text layer,True
 7866,2025-07-10,ANP 2023-2027,مداولات مجلس نواب الشعب الجلسة عدد 59 بتاريخ 08-2025/07/10,https://drive.arp.tn/index.php/s/A4d8Tf4yTb8qZ3j,ocr,True
-7867,2025-??-??,ANP 2023-2027,مداولات مجلس نواب الشعب الجلسة عدد 60 بتاريخ 14 جويلية 2025,https://drive.arp.tn/index.php/s/QmLqcPD8MneNL7j,text layer,True
+7867,2025-07-14,ANP 2023-2027,مداولات مجلس نواب الشعب الجلسة عدد 60 بتاريخ 14 جويلية 2025,https://drive.arp.tn/index.php/s/QmLqcPD8MneNL7j,text layer,True
 7868,2025-07-15,ANP 2023-2027,مداولات مجلس نواب الشعب الجلسة عدد 61 بتاريخ 15/07/2025,https://drive.arp.tn/index.php/s/t2QLEiT8p7Ds3mF,text layer,True
 7870,2025-07-21,ANP 2023-2027,مداولات مجلس نواب الشعب الجلسة عدد 62 بتاريخ 21/07/2025,https://drive.arp.tn/index.php/s/HNmReWiNSEK6mda,ocr,True
-7871,2025-23-22,ANP 2023-2027,مداولات مجلس نواب الشعب الجلسة عدد 63 بتاريخ 22-23-2025/07/24,https://drive.arp.tn/index.php/s/jS8YXpLdDHLRDBm,text layer,True
+7871,2025-07-22,ANP 2023-2027,مداولات مجلس نواب الشعب الجلسة عدد 63 بتاريخ 22-23-2025/07/24,https://drive.arp.tn/index.php/s/jS8YXpLdDHLRDBm,text layer,True
 7872,2025-07-29,ANP 2023-2027,مداولات مجلس نواب الشعب الجلسة عدد 64 بتاريخ 29/07/2025,https://drive.arp.tn/index.php/s/jS8YXpLdDHLRDBm,text layer,True
 8383,2026-10-27,ANP 2023-2027,مداولات مجلس النواب الجلسة عدد 01 بتاريخ 2026/10/27,https://drive.arp.tn/index.php/s/QEBFdpqGAgLjPZr,text layer,True
 8385,2026-11-09,ANP 2023-2027,مداولات مجلس نواب الشعب الجلسة عدد 02 بتاريخ (9-10)/2026/11,https://drive.arp.tn/index.php/s/GRAmpezXj8t7DPR,text layer,True
