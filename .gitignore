@@ -1,0 +1,8 @@
+data/pdf/
+data/text/
+data/ocr/
+data/corpus_turns.jsonl
+data/*.pkl
+data/members_*.json
+__pycache__/
+*.pyc

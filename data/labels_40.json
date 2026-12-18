@@ -1,0 +1,202 @@
+{
+ "0": {
+  "fr": "Discours général",
+  "ar": "",
+  "group": "generic"
+ },
+ "1": {
+  "fr": "Votes",
+  "ar": "",
+  "group": "procedure"
+ },
+ "2": {
+  "fr": "Jargon administratif",
+  "ar": "",
+  "group": "generic"
+ },
+ "3": {
+  "fr": "Développement régional et infrastructures",
+  "ar": "التنمية الجهوية والبنية التحتية",
+  "group": "substantive"
+ },
+ "4": {
+  "fr": "Correspondance officielle",
+  "ar": "",
+  "group": "procedure"
+ },
+ "5": {
+  "fr": "Bulletin d'abonnement",
+  "ar": "",
+  "group": "procedure"
+ },
+ "6": {
+  "fr": "Amendements",
+  "ar": "",
+  "group": "procedure"
+ },
+ "7": {
+  "fr": "Rapports de commission",
+  "ar": "",
+  "group": "procedure"
+ },
+ "8": {
+  "fr": "Listes de noms",
+  "ar": "",
+  "group": "procedure"
+ },
+ "9": {
+  "fr": "Discours général (2)",
+  "ar": "",
+  "group": "generic"
+ },
+ "10": {
+  "fr": "Éducation et enseignement supérieur",
+  "ar": "التعليم والتعليم العالي",
+  "group": "substantive"
+ },
+ "11": {
+  "fr": "Santé",
+  "ar": "الصحة",
+  "group": "substantive"
+ },
+ "12": {
+  "fr": "Fiscalité",
+  "ar": "الجباية",
+  "group": "substantive"
+ },
+ "13": {
+  "fr": "Budget de l'État",
+  "ar": "ميزانية الدولة",
+  "group": "substantive"
+ },
+ "14": {
+  "fr": "Horaires de séance",
+  "ar": "",
+  "group": "procedure"
+ },
+ "15": {
+  "fr": "Prêts et accords de financement",
+  "ar": "القروض واتفاقيات التمويل",
+  "group": "substantive"
+ },
+ "16": {
+  "fr": "Agriculture et commerce",
+  "ar": "الفلاحة والتجارة",
+  "group": "substantive"
+ },
+ "17": {
+  "fr": "Politique, révolution et démocratie",
+  "ar": "السياسة والثورة والديمقراطية",
+  "group": "substantive"
+ },
+ "18": {
+  "fr": "Votes (2)",
+  "ar": "",
+  "group": "procedure"
+ },
+ "19": {
+  "fr": "Règlement intérieur",
+  "ar": "",
+  "group": "procedure"
+ },
+ "20": {
+  "fr": "Banque centrale et finance",
+  "ar": "البنك المركزي والقطاع المالي",
+  "group": "substantive"
+ },
+ "21": {
+  "fr": "Transport",
+  "ar": "النقل",
+  "group": "substantive"
+ },
+ "22": {
+  "fr": "Sécurité, défense et terrorisme",
+  "ar": "الأمن والدفاع والإرهاب",
+  "group": "substantive"
+ },
+ "23": {
+  "fr": "Affaires sociales et emploi",
+  "ar": "الشؤون الاجتماعية والتشغيل",
+  "group": "substantive"
+ },
+ "24": {
+  "fr": "Jeunesse et sport",
+  "ar": "الشباب والرياضة",
+  "group": "substantive"
+ },
+ "25": {
+  "fr": "Justice",
+  "ar": "القضاء",
+  "group": "substantive"
+ },
+ "26": {
+  "fr": "Eau potable",
+  "ar": "الماء الصالح للشرب",
+  "group": "substantive"
+ },
+ "27": {
+  "fr": "Collectivités locales",
+  "ar": "الجماعات المحلية",
+  "group": "substantive"
+ },
+ "28": {
+  "fr": "Élections et instances indépendantes",
+  "ar": "الانتخابات والهيئات المستقلة",
+  "group": "substantive"
+ },
+ "29": {
+  "fr": "Économie et investissement",
+  "ar": "الاقتصاد والاستثمار",
+  "group": "substantive"
+ },
+ "30": {
+  "fr": "Foncier et domaines de l'État",
+  "ar": "العقارات وأملاك الدولة",
+  "group": "substantive"
+ },
+ "31": {
+  "fr": "Femmes, enfance et famille",
+  "ar": "المرأة والطفولة والأسرة",
+  "group": "substantive"
+ },
+ "32": {
+  "fr": "Votes (3)",
+  "ar": "",
+  "group": "procedure"
+ },
+ "33": {
+  "fr": "Ouverture de séance",
+  "ar": "",
+  "group": "procedure"
+ },
+ "34": {
+  "fr": "Énergie, industrie et mines",
+  "ar": "الطاقة والصناعة والمناجم",
+  "group": "substantive"
+ },
+ "35": {
+  "fr": "Culture et tourisme",
+  "ar": "الثقافة والسياحة",
+  "group": "substantive"
+ },
+ "36": {
+  "fr": "Environnement et pollution",
+  "ar": "البيئة والتلوث",
+  "group": "substantive"
+ },
+ "37": {
+  "fr": "Questions écrites",
+  "ar": "",
+  "group": "procedure"
+ },
+ "38": {
+  "fr": "Affaires étrangères et Palestine",
+  "ar": "الشؤون الخارجية وفلسطين",
+  "group": "substantive"
+ },
+ "39": {
+  "fr": "Blocs et partis parlementaires",
+  "ar": "الكتل والأحزاب البرلمانية",
+  "group": "substantive"
+ }
+}
